@@ -1,0 +1,2 @@
+- **sudo fdisk -l** : lấy danh sách tất cả các ổ cứng của máy
+- **mount -t ntfs-3g -o rw/dev/sda7** : Dùng cho trường hợp từ ubuntu không truy cập được vào ổ cứng của win "đây là cài song song win vs ubuntu"
