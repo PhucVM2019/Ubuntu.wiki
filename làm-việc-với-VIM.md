@@ -1,0 +1,3 @@
+- mở file bất kỳ :
+- vim namefile.txt
+- để bắt đầu soạn thảo gõ :i, kết thúc gõ esc -> :wq để lưu và thoát, :q không lưu và thoát, :w lưu file
